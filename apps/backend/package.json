@@ -2,7 +2,7 @@
   "name": "ride-backend",
   "version": "1.0.0",
   "description": "Ride-sharing backend with OSRM routing",
-  "author": "Sai Goutham <saigoutham17@users.noreply.github.com>",
+  "author": "Vishal <vishalsaikedhari2007@gmail.com>",
   "private": true,
   "license": "MIT",
   "scripts": {

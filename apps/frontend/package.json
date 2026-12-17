@@ -1,7 +1,7 @@
 {
   "name": "the-ride-frontend",
   "version": "1.0.0",
-  "author": "Sai Goutham <saigoutham17@users.noreply.github.com>",
+  "author": "Vishal <vishalsaikedhari2007@gmail.com>",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
