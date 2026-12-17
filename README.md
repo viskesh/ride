@@ -274,15 +274,3 @@ Connect to `ws://localhost:3001/ws?token=<JWT>`
 - `order:<id>`: Receives live telemetry for specific orders
 
 ---
-
-## 📄 License
-
-Distributed under the MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-## 👨‍💻 Author
-
-**Sai Goutham**
-* GitHub: [@saigoutham17](https://github.com/saigoutham17)
-* Project: [The Ride](https://github.com/saigoutham17/the-ride)
